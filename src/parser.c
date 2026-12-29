@@ -24,7 +24,7 @@ char *parse(FILE *filename)
   char buf[MAXBUF];
   char *retval;
   int count  = 0;
-  char input = 0;
+  int input = 0;
 
  /* Start a loop to get a word or phrase */
   while (input != EOF)

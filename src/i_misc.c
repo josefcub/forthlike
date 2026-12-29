@@ -39,7 +39,7 @@ int do_notify()
 int do_read()
 {
   char buf[MAXBUF];
-  char inp = 0;
+  int inp = 0;
   int count = 0;
 
   /* Read the string */
